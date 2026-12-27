@@ -1,0 +1,239 @@
+{
+  "_comment": "Steam achievements of Sun Town. The API names must match shared/steam/achievements.lua (server/achievements_test.lua checks it). Set up in Steamworks by hand: docs/steam_achievements.md. Icons: python tools/generate_achievement_icons.py. 'icon': a building icon (building) or a goods glyph on a tile colour (good + tile), with an optional label on a badge.",
+  "achievements": [
+    {
+      "id": "ACH_START_TOWN",
+      "name": { "en": "Founder", "ru": "Основатель" },
+      "desc": { "en": "Start your first town.", "ru": "Начните свой первый город." },
+      "icon": { "building": "town_hall" }
+    },
+    {
+      "id": "ACH_FIRST_BUILDING",
+      "name": { "en": "Groundbreaking", "ru": "Первый камень" },
+      "desc": { "en": "Construct a building of your own.", "ru": "Постройте своё первое здание." },
+      "icon": { "good": "upgrade", "tile": "civic" }
+    },
+    {
+      "id": "ACH_SMALL_SETTLEMENT",
+      "name": { "en": "Small Settlement", "ru": "Посёлок" },
+      "desc": { "en": "Have 20 finished buildings in your town.", "ru": "Пусть в городе стоят 20 готовых зданий." },
+      "icon": { "building": "house", "label": "20" }
+    },
+    {
+      "id": "ACH_FIRST_DELIVERY",
+      "name": { "en": "Open for Business", "ru": "Торговля открыта" },
+      "desc": { "en": "Sell your first batch of goods.", "ru": "Продайте первую партию товара." },
+      "icon": { "building": "trade_depot" }
+    },
+    {
+      "id": "ACH_FIRST_GOAL",
+      "name": { "en": "On Target", "ru": "В цель" },
+      "desc": { "en": "Complete your first goal.", "ru": "Выполните первую цель." },
+      "icon": { "good": "trophy", "tile": "field" }
+    },
+    {
+      "id": "ACH_TIER_1",
+      "name": { "en": "Homestead", "ru": "Хутор" },
+      "desc": { "en": "Reach the tier 1 star milestone.", "ru": "Наберите звёзды на первый тир." },
+      "icon": { "good": "star", "tile": "field", "label": "1" }
+    },
+    {
+      "id": "ACH_TIER_2",
+      "name": { "en": "Crafts", "ru": "Ремёсла" },
+      "desc": { "en": "Reach the tier 2 star milestone.", "ru": "Наберите звёзды на второй тир." },
+      "icon": { "good": "star", "tile": "food", "label": "2" }
+    },
+    {
+      "id": "ACH_TIER_3",
+      "name": { "en": "Plantations", "ru": "Плантации" },
+      "desc": { "en": "Reach the tier 3 star milestone.", "ru": "Наберите звёзды на третий тир." },
+      "icon": { "good": "star", "tile": "animal", "label": "3" }
+    },
+    {
+      "id": "ACH_TIER_4",
+      "name": { "en": "Factories", "ru": "Фабрики" },
+      "desc": { "en": "Reach the tier 4 star milestone.", "ru": "Наберите звёзды на четвёртый тир." },
+      "icon": { "good": "star", "tile": "industry", "label": "4" }
+    },
+    {
+      "id": "ACH_TIER_5",
+      "name": { "en": "Heavy Industry", "ru": "Тяжёлая промышленность" },
+      "desc": { "en": "Reach the tier 5 star milestone.", "ru": "Наберите звёзды на пятый тир." },
+      "icon": { "good": "star", "tile": "oil", "label": "5" }
+    },
+    {
+      "id": "ACH_TIER_6",
+      "name": { "en": "Luxury", "ru": "Роскошь" },
+      "desc": { "en": "Reach the final star milestone at tier 6.", "ru": "Наберите звёзды на шестой, последний тир." },
+      "icon": { "good": "star", "tile": "light", "label": "6" }
+    },
+    {
+      "id": "ACH_STAR_TOWN",
+      "name": { "en": "Star Town", "ru": "Город-звезда" },
+      "desc": { "en": "Reach the season goal: 500,000 stars.", "ru": "Достигните цели сезона: 500 000 звёзд." },
+      "icon": { "good": "sun", "tile": "steam" }
+    },
+    {
+      "id": "ACH_GOALS_10",
+      "name": { "en": "Goal Getter", "ru": "Целеустремлённый" },
+      "desc": { "en": "Complete 10 goals.", "ru": "Выполните 10 целей." },
+      "icon": { "good": "trophy", "tile": "water", "label": "10" }
+    },
+    {
+      "id": "ACH_GOALS_30",
+      "name": { "en": "Halfway There", "ru": "Полпути" },
+      "desc": { "en": "Complete 30 goals.", "ru": "Выполните 30 целей." },
+      "icon": { "good": "trophy", "tile": "civic", "label": "30" }
+    },
+    {
+      "id": "ACH_GOALS_ALL",
+      "name": { "en": "Master Planner", "ru": "Генеральный план" },
+      "desc": { "en": "Complete every goal of the season.", "ru": "Выполните все цели сезона." },
+      "icon": { "good": "trophy", "tile": "steam" }
+    },
+    {
+      "id": "ACH_DELIVERIES_100",
+      "name": { "en": "Trucking Along", "ru": "Колёса крутятся" },
+      "desc": { "en": "Sell 100 batches of goods.", "ru": "Продайте 100 партий товара." },
+      "icon": { "good": "gasoline", "tile": "oil", "label": "100" }
+    },
+    {
+      "id": "ACH_DELIVERIES_1000",
+      "name": { "en": "Logistics Hub", "ru": "Логистический узел" },
+      "desc": { "en": "Sell 1,000 batches of goods.", "ru": "Продайте 1 000 партий товара." },
+      "icon": { "good": "coin", "tile": "storage", "label": "1K" }
+    },
+    {
+      "id": "ACH_DELIVERIES_5000",
+      "name": { "en": "Trade Empire", "ru": "Торговая империя" },
+      "desc": { "en": "Sell 5,000 batches of goods.", "ru": "Продайте 5 000 партий товара." },
+      "icon": { "good": "coin", "tile": "steam", "label": "5K" }
+    },
+    {
+      "id": "ACH_GOODS_10",
+      "name": { "en": "Variety Store", "ru": "Лавка всякой всячины" },
+      "desc": { "en": "Sell 10 different goods.", "ru": "Продайте 10 разных товаров." },
+      "icon": { "good": "crate", "tile": "storage", "label": "10" }
+    },
+    {
+      "id": "ACH_GOODS_20",
+      "name": { "en": "Jack of All Trades", "ru": "Мастер на все руки" },
+      "desc": { "en": "Sell 20 different goods.", "ru": "Продайте 20 разных товаров." },
+      "icon": { "good": "crate", "tile": "civic", "label": "20" }
+    },
+    {
+      "id": "ACH_SELL_BREAD",
+      "name": { "en": "Daily Bread", "ru": "Хлеб насущный" },
+      "desc": { "en": "Sell a batch of bread.", "ru": "Продайте партию хлеба." },
+      "icon": { "good": "bread", "tile": "food" }
+    },
+    {
+      "id": "ACH_SELL_GASOLINE",
+      "name": { "en": "Black Gold", "ru": "Чёрное золото" },
+      "desc": { "en": "Sell a batch of gasoline.", "ru": "Продайте партию бензина." },
+      "icon": { "good": "gasoline", "tile": "oil" }
+    },
+    {
+      "id": "ACH_SELL_STEEL",
+      "name": { "en": "Forged in Fire", "ru": "Закалка" },
+      "desc": { "en": "Sell a batch of steel.", "ru": "Продайте партию стали." },
+      "icon": { "good": "steel", "tile": "industry" }
+    },
+    {
+      "id": "ACH_SELL_WINE",
+      "name": { "en": "Fine Vintage", "ru": "Урожайный год" },
+      "desc": { "en": "Sell a batch of wine.", "ru": "Продайте партию вина." },
+      "icon": { "good": "wine", "tile": "animal" }
+    },
+    {
+      "id": "ACH_SELL_CANDY",
+      "name": { "en": "Sweet Tooth", "ru": "Сладкоежка" },
+      "desc": { "en": "Sell a batch of candy.", "ru": "Продайте партию конфет." },
+      "icon": { "good": "candy", "tile": "food" }
+    },
+    {
+      "id": "ACH_MONEY_100K",
+      "name": { "en": "Well Off", "ru": "Зажиточный" },
+      "desc": { "en": "Have $100,000 at once.", "ru": "Накопите $100 000." },
+      "icon": { "good": "dollar", "tile": "field", "label": "100K" }
+    },
+    {
+      "id": "ACH_MONEY_1M",
+      "name": { "en": "Millionaire", "ru": "Миллионер" },
+      "desc": { "en": "Have $1,000,000 at once.", "ru": "Накопите $1 000 000." },
+      "icon": { "good": "dollar", "tile": "steam", "label": "1M" }
+    },
+    {
+      "id": "ACH_BUILDINGS_40",
+      "name": { "en": "Boomtown", "ru": "Город растёт" },
+      "desc": { "en": "Have 40 finished buildings in your town.", "ru": "Пусть в городе стоят 40 готовых зданий." },
+      "icon": { "building": "warehouse", "label": "40" }
+    },
+    {
+      "id": "ACH_BUILDINGS_70",
+      "name": { "en": "Metropolis", "ru": "Мегаполис" },
+      "desc": { "en": "Have 70 finished buildings in your town.", "ru": "Пусть в городе стоят 70 готовых зданий." },
+      "icon": { "building": "steel_mill", "label": "70" }
+    },
+    {
+      "id": "ACH_WINDMILLS",
+      "name": { "en": "Wind Farm", "ru": "Ветряная ферма" },
+      "desc": { "en": "Have 5 windmills.", "ru": "Постройте 5 ветряков." },
+      "icon": { "building": "windmill", "label": "5" }
+    },
+    {
+      "id": "ACH_FIRST_PARCEL",
+      "name": { "en": "New Horizons", "ru": "Новые горизонты" },
+      "desc": { "en": "Buy a land parcel.", "ru": "Купите участок земли." },
+      "icon": { "good": "tree", "tile": "field" }
+    },
+    {
+      "id": "ACH_PARCELS_10",
+      "name": { "en": "Landowner", "ru": "Землевладелец" },
+      "desc": { "en": "Buy 10 land parcels.", "ru": "Купите 10 участков земли." },
+      "icon": { "good": "tree", "tile": "animal", "label": "10" }
+    },
+    {
+      "id": "ACH_IMPROVED_ROAD",
+      "name": { "en": "Smooth Ride", "ru": "Скатертью дорога" },
+      "desc": { "en": "Upgrade a road to the third level.", "ru": "Улучшите дорогу до третьего уровня." },
+      "icon": { "good": "stone", "tile": "industry", "label": "3" }
+    },
+    {
+      "id": "ACH_STEAM_BUILDING",
+      "name": { "en": "Rare Find", "ru": "Редкая находка" },
+      "desc": { "en": "Place a special building from your Steam Inventory.", "ru": "Поставьте особое здание из инвентаря Steam." },
+      "icon": { "building": "golden_windmill" }
+    },
+    {
+      "id": "ACH_MONUMENT",
+      "name": { "en": "Monumental", "ru": "На века" },
+      "desc": { "en": "Place the Town Monument.", "ru": "Поставьте Монумент города." },
+      "icon": { "building": "town_monument" }
+    },
+    {
+      "id": "ACH_MULTIPLAYER",
+      "name": { "en": "Good Neighbours", "ru": "Добрые соседи" },
+      "desc": { "en": "Play a town in an online season.", "ru": "Сыграйте в онлайн-сезоне." },
+      "icon": { "building": "grand_market" }
+    },
+    {
+      "id": "ACH_SEASON_COMPLETE",
+      "name": { "en": "Seasoned Mayor", "ru": "Бывалый мэр" },
+      "desc": { "en": "Play a town to the end of a season.", "ru": "Доиграйте город до конца сезона." },
+      "icon": { "good": "sun", "tile": "water" }
+    },
+    {
+      "id": "ACH_SEASON_TOP10",
+      "name": { "en": "Top Ten", "ru": "Первая десятка" },
+      "desc": { "en": "Finish an online season in the top 10.", "ru": "Закончите онлайн-сезон в первой десятке." },
+      "icon": { "good": "trophy", "tile": "light", "label": "10" }
+    },
+    {
+      "id": "ACH_SEASON_CHAMPION",
+      "name": { "en": "Champion", "ru": "Чемпион" },
+      "desc": { "en": "Finish an online season in first place.", "ru": "Закончите онлайн-сезон на первом месте." },
+      "icon": { "good": "trophy", "tile": "steam", "label": "1" }
+    }
+  ]
+}
